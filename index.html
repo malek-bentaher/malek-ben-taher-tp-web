@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Jardin | Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#accueil">Le Jardin</a>
+    <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mainNav">☰ Menu</button>
+    <nav id="mainNav">
+      <a href="#accueil">Accueil</a><a href="#carte">La carte</a><a href="#apropos">À propos</a><a href="#reservation">Réservation</a>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil" class="welcome">
+      <p class="tag">Cuisine fraîche · Ambiance conviviale</p>
+      <h1>Bienvenue au Jardin</h1>
+      <p>Une cuisine simple et généreuse, préparée avec des produits de saison.</p>
+      <a class="button-link" href="#carte">Découvrir la carte</a>
+    </section>
+    <section id="carte">
+      <h2>Notre carte</h2>
+      <p class="muted">Quelques suggestions de la maison.</p>
+      <div class="menu-grid">
+        <article class="dish"><img src="images/salade.svg" alt="Illustration d'une salade fraîche"><h3>Salade méditerranéenne</h3><p>Légumes frais, olives et fromage.</p><strong>18 DT</strong></article>
+        <article class="dish"><img src="images/pates.svg" alt="Illustration d'une assiette de pâtes"><h3>Pâtes du Jardin</h3><p>Sauce tomate, basilic et parmesan.</p><strong>24 DT</strong></article>
+        <article class="dish"><img src="images/pizza.svg" alt="Illustration d'une pizza"><h3>Pizza végétarienne</h3><p>Légumes grillés et mozzarella.</p><strong>26 DT</strong></article>
+      </div>
+    </section>
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Le Jardin est un restaurant imaginaire créé dans le cadre d’un mini-projet HTML, CSS et JavaScript. Notre idée : proposer un cadre accueillant et une carte variée.</p>
+    </section>
+    <section id="reservation">
+      <h2>Réserver une table</h2>
+      <form id="bookingForm" novalidate>
+        <label for="customerName">Nom complet</label><input id="customerName" name="customerName" required>
+        <label for="bookingDate">Date</label><input id="bookingDate" name="bookingDate" type="date" required>
+        <label for="people">Nombre de personnes</label><input id="people" name="people" type="number" min="1" max="12" value="2" required>
+        <button type="submit">Envoyer la demande</button>
+        <p id="bookingMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>Horaires : tous les jours, 12h00–22h00 · Contact : 00 000 000</p><p>© Le Jardin — Projet pédagogique</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
